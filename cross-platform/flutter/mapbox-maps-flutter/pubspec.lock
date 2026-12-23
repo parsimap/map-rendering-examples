@@ -91,38 +91,46 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.1.0"
+  listen:
+    dependency: transitive
+    description:
+      name: listen
+      sha256: "47501a08016a43fcad79252439d723f50f14f88fa7bfd8a177e0a417e5c9e1f2"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.1"
   mapbox_maps_flutter:
     dependency: "direct main"
     description:
       name: mapbox_maps_flutter
-      sha256: f65c20ea6590e1c28f56f4045919b79710de07a8acf109dec92d9d07ac6ac60a
+      sha256: "1bfe6883c20c09399f9abc73eb1921a44664f8443f4eac483069d1b81c9f5ffb"
       url: "https://pub.dev"
     source: hosted
-    version: "3.34.2"
+    version: "3.37.1"
   mapbox_maps_flutter_mobile:
     dependency: transitive
     description:
       name: mapbox_maps_flutter_mobile
-      sha256: "8c43f4394fc77b37f74f58bfec094c176dc0d8bf3199bbbfaf573d672b429640"
+      sha256: dfc36eb727ab225a86cf23fd87c51b32fad8a10f726178309f8fcdaa2c7b912a
       url: "https://pub.dev"
     source: hosted
-    version: "3.34.2"
+    version: "3.37.1"
   mapbox_maps_flutter_platform_interface:
     dependency: transitive
     description:
       name: mapbox_maps_flutter_platform_interface
-      sha256: "2019616aa8289f217433b75404af10685a84a06865d4ed2c9d36476b543dcc71"
+      sha256: "2997e643fe27e7c74c021f759a4881f1db572a7b109434df02ef30b3d2ced2f1"
       url: "https://pub.dev"
     source: hosted
-    version: "3.34.2"
+    version: "3.37.1"
   mapbox_maps_flutter_web:
     dependency: transitive
     description:
       name: mapbox_maps_flutter_web
-      sha256: bf3bc977280f2d3516adc6aa154cf11b767ec396fbb530a81f31a934310e8b86
+      sha256: a398b80b4b37279835e88eea137cfafd41cffcb5dfb02978f7aea30b8675c1ec
       url: "https://pub.dev"
     source: hosted
-    version: "3.34.2"
+    version: "3.37.1"
   material_color_utilities:
     dependency: transitive
     description:
@@ -135,10 +143,10 @@ packages:
     dependency: transitive
     description:
       name: meta
-      sha256: c82594181e3312f3d0695fc95aaaf7758d75b8d4ae2bbecf223b9fd5109a059d
+      sha256: "307249ce4ff29d58a18e97f6345f539382eb9c9c29ecda628900f31de0443dd9"
       url: "https://pub.dev"
     source: hosted
-    version: "1.18.3"
+    version: "1.19.0"
   path:
     dependency: transitive
     description:
@@ -204,10 +212,10 @@ packages:
     dependency: transitive
     description:
       name: vector_math
-      sha256: "1d774bbdf6b72a0b12122fc1560c9c2d2a67db5a4a4cc2bd8a5c990ab20e3188"
+      sha256: fa49e1674cb84acb900141714e6c6e1f9ae099827c24d141430ff6819db4e1bc
       url: "https://pub.dev"
     source: hosted
-    version: "2.4.0"
+    version: "2.4.4"
   web:
     dependency: transitive
     description:
